@@ -1,0 +1,15 @@
+
+nama = input("Masukkan nama: ")
+nim = input("Masukkan NIM: ")
+prodi = input("Masukkan prodi: ")
+
+# Simpan ke file
+with open("biodata.txt", "w") as file:
+    file.write(nama + "," + nim + "," + prodi)
+
+# Baca kembali isi file
+with open("biodata.txt", "r") as file:
+    data = file.read().split(",")
+
+print("\nData Biodata")
+print("Nama :", data[0])

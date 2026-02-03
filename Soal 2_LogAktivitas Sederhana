@@ -1,0 +1,9 @@
+
+from datetime import datetime
+
+waktu = datetime.now().strftime("%H:%M")
+
+with open("log.txt", "a") as file:
+    file.write("[" + waktu + "] Program dijalankan\n")
+
+print("Log berhasil ditambahkan")
